@@ -4,244 +4,474 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Digital Library Portal</title>
+    <title>Digital Library | Library Management</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>📚 Digital Library Portal</h1>
-    <p>Manage Books, Members and Borrowing Records</p>
-</header>
+<div class="app">
 
-<nav>
-    <a href="#strings">String Tasks</a>
-    <a href="#arrays">Array Tasks</a>
-    <a href="#functions">Calculations</a>
-    <a href="#validation">Validation</a>
-    <a href="#members">Members</a>
-    <a href="#objects">Book Objects</a>
-    <a href="#timer">Countdown</a>
-</nav>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">📚</div>
+            <div>
+                <h2>LIBRARY<span>HUB</span></h2>
+                <small>Digital Library Portal</small>
+            </div>
+        </div>
 
-<main>
+        <div class="nav-label">MAIN MENU</div>
 
-<!-- STRING MANIPULATION: TASKS 1-6 -->
-<section id="strings">
-    <h2>1. String Manipulation (Tasks 1–6)</h2>
+        <nav class="side-nav">
+            <a href="#dashboard" class="active">⌂ <span>Dashboard</span></a>
+            <a href="#strings">Aa <span>String Operations</span></a>
+            <a href="#arrays">▤ <span>Book Collections</span></a>
+            <a href="#functions">ƒx <span>Calculations</span></a>
+            <a href="#validation">✓ <span>Input Validation</span></a>
+            <a href="#members">♙ <span>Membership</span></a>
+            <a href="#objects">▣ <span>Book Catalogue</span></a>
+            <a href="#timer">◷ <span>Borrowing Timer</span></a>
+        </nav>
 
-    <label>Book Title:</label>
-    <input type="text" id="bookTitle" placeholder="Enter book title">
+        <div class="sidebar-bottom">
+            <div class="side-note">
+                <span>📖</span>
+                <strong>Your Digital Library</strong>
+                <p>Manage your books and members in one place.</p>
+            </div>
+            <small>Practical Examination 2026/2027</small>
+        </div>
+    </aside>
 
-    <button onclick="reverseTitle()">Reverse Title</button>
-    <button onclick="extractCharacters()">Extract Characters</button>
-    <button onclick="lowercaseTitle()">Convert to Lowercase</button>
+    <!-- MAIN AREA -->
+    <div class="main-area">
 
-    <div id="stringResult" class="result"></div>
+        <header class="topbar">
+            <div>
+                <span class="eyebrow">LIBRARY MANAGEMENT SYSTEM</span>
+                <h1>Digital Library Portal</h1>
+            </div>
+            <div class="top-user">
+                <div class="avatar">L</div>
+                <div>
+                    <strong>Library Admin</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
 
-    <hr>
+        <main>
 
-    <label>Book Description:</label>
-    <textarea id="bookDescription" placeholder="Enter book description"></textarea>
+            <!-- DASHBOARD -->
+            <section id="dashboard" class="dashboard-section">
+                <div class="welcome-banner">
+                    <div>
+                        <span class="eyebrow">WELCOME TO YOUR LIBRARY</span>
+                        <h2>Discover. Read. Manage.</h2>
+                        <p>Your central place to manage books, members and borrowing activities.</p>
+                        <a href="#objects" class="primary-link">Explore Book Catalogue →</a>
+                    </div>
+                    <div class="banner-icon">📚</div>
+                </div>
 
-    <button onclick="findLongestWord()">Find Longest Word</button>
-    <button onclick="countWordsSymbols()">Count Words and Symbols</button>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">📚</span>
+                        <p>Total Sample Books</p>
+                        <h2 id="bookCount">6</h2>
+                        <small>In the collection</small>
+                    </div>
 
-    <label>Old Author Name:</label>
-    <input type="text" id="oldAuthor" placeholder="Old author name">
+                    <div class="stat-card">
+                        <span class="stat-icon">♙</span>
+                        <p>Registered Members</p>
+                        <h2 id="memberCount">0</h2>
+                        <small>Registered users</small>
+                    </div>
 
-    <label>New Author Name:</label>
-    <input type="text" id="newAuthor" placeholder="New author name">
+                    <div class="stat-card">
+                        <span class="stat-icon">✓</span>
+                        <p>Available Catalogue Books</p>
+                        <h2 id="availableCount">2</h2>
+                        <small>Ready to borrow</small>
+                    </div>
 
-    <button onclick="replaceAuthor()">Replace Author</button>
+                    <div class="stat-card">
+                        <span class="stat-icon">◷</span>
+                        <p>Borrowing Timer</p>
+                        <h2>01:00</h2>
+                        <small>Default countdown</small>
+                    </div>
+                </div>
 
-    <div id="descriptionResult" class="result"></div>
-</section>
+                <div class="dashboard-info">
+                    <div class="panel">
+                        <h3>Quick Access</h3>
+                        <p>Choose a library function to get started.</p>
+                        <div class="quick-grid">
+                            <a href="#strings">Aa <span>String Tools</span></a>
+                            <a href="#arrays">▤ <span>Book Collection</span></a>
+                            <a href="#members">♙ <span>Register Member</span></a>
+                            <a href="#functions">ƒx <span>Calculators</span></a>
+                        </div>
+                    </div>
 
-<!-- ARRAYS: TASKS 7-14 -->
-<section id="arrays">
-    <h2>2. Arrays and Array Methods (Tasks 7–14)</h2>
+                    <div class="panel">
+                        <h3>About This Project</h3>
+                        <p>This website demonstrates 30 JavaScript practical programming tasks using a digital library scenario.</p>
+                        <div class="tech-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    <button onclick="displayBooks()">Display Six Books</button>
-    <button onclick="showFourthBook()">Show Fourth Book</button>
+            <!-- TASKS 1-6 -->
+            <section id="strings" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASKS 01–06</span>
+                        <h2>String Manipulation</h2>
+                        <p>Explore and manipulate book titles and descriptions.</p>
+                    </div>
+                    <span class="section-icon">Aa</span>
+                </div>
 
-    <label>Add Book Using Popup:</label>
-    <button onclick="addBookPrompt()">Add Book</button>
+                <div class="panel">
+                    <h3>Book Title Operations</h3>
+                    <label>Enter Book Title</label>
+                    <input type="text" id="bookTitle" placeholder="e.g. The Great Gatsby">
 
-    <label>Find Book Index:</label>
-    <input type="text" id="searchBook" placeholder="Enter book title">
-    <button onclick="findBookIndex()">Find Index</button>
+                    <div class="button-group">
+                        <button onclick="reverseTitle()">Reverse Title</button>
+                        <button onclick="extractCharacters()">Extract Characters</button>
+                        <button onclick="lowercaseTitle()">Lowercase</button>
+                    </div>
+                    <div id="stringResult" class="result"></div>
+                </div>
 
-    <button onclick="uppercaseBooks()">Convert All to Uppercase</button>
-    <button onclick="removeDuplicates()">Remove Duplicates</button>
+                <div class="panel">
+                    <h3>Book Description Operations</h3>
+                    <label>Enter Book Description</label>
+                    <textarea id="bookDescription" placeholder="Enter a description of your book..."></textarea>
 
-    <label>Remove Book (position 1–6):</label>
-    <input type="number" id="removePosition" placeholder="Enter position">
-    <button onclick="removeBook()">Remove Using Splice</button>
+                    <div class="button-group">
+                        <button onclick="findLongestWord()">Find Longest Word</button>
+                        <button onclick="countWordsSymbols()">Count Words & Symbols</button>
+                    </div>
 
-    <label>Insert New Book:</label>
-    <input type="text" id="insertBook" placeholder="New book title">
-    <input type="number" id="insertPosition" placeholder="Position (1–7)">
-    <button onclick="insertBook()">Insert Using Splice</button>
+                    <div class="form-grid">
+                        <div>
+                            <label>Old Author Name</label>
+                            <input type="text" id="oldAuthor" placeholder="Old author">
+                        </div>
+                        <div>
+                            <label>New Author Name</label>
+                            <input type="text" id="newAuthor" placeholder="New author">
+                        </div>
+                    </div>
 
-    <div id="arrayResult" class="result"></div>
-</section>
+                    <button onclick="replaceAuthor()">Replace Author</button>
+                    <div id="descriptionResult" class="result"></div>
+                </div>
+            </section>
 
-<!-- FUNCTIONS: TASKS 15-19 -->
-<section id="functions">
-    <h2>3. Functions and Calculations (Tasks 15–19)</h2>
+            <!-- TASKS 7-14 -->
+            <section id="arrays" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASKS 07–14</span>
+                        <h2>Book Collections & Arrays</h2>
+                        <p>Manage the library collection using JavaScript array methods.</p>
+                    </div>
+                    <span class="section-icon">▤</span>
+                </div>
 
-    <h3>15. Library Fine Calculator</h3>
-    <input type="number" id="fineValue1" placeholder="First amount">
-    <select id="fineOperation">
-        <option value="+">Addition (+)</option>
-        <option value="-">Subtraction (-)</option>
-        <option value="*">Multiplication (*)</option>
-        <option value="/">Division (/)</option>
-    </select>
-    <input type="number" id="fineValue2" placeholder="Second amount">
-    <button onclick="calculateFine()">Calculate</button>
-    <div id="fineResult" class="result"></div>
+                <div class="panel">
+                    <h3>Book Collection Manager</h3>
+                    <div class="button-group">
+                        <button onclick="displayBooks()">Display All Books</button>
+                        <button onclick="showFourthBook()">Show Fourth Book</button>
+                        <button onclick="addBookPrompt()">Add Book (Popup)</button>
+                        <button onclick="uppercaseBooks()">Uppercase All</button>
+                        <button onclick="removeDuplicates()">Remove Duplicates</button>
+                    </div>
 
-    <hr>
+                    <div class="form-grid">
+                        <div>
+                            <label>Search Book Title</label>
+                            <input type="text" id="searchBook" placeholder="Enter book title">
+                            <button onclick="findBookIndex()">Find Book Index</button>
+                        </div>
+                        <div>
+                            <label>Remove Book by Position</label>
+                            <input type="number" id="removePosition" min="1" placeholder="Position">
+                            <button class="danger-btn" onclick="removeBook()">Remove Book</button>
+                        </div>
+                        <div>
+                            <label>New Book Title</label>
+                            <input type="text" id="insertBook" placeholder="Enter new title">
+                        </div>
+                        <div>
+                            <label>Insertion Position</label>
+                            <input type="number" id="insertPosition" min="1" placeholder="Position">
+                            <button onclick="insertBook()">Insert Book</button>
+                        </div>
+                    </div>
 
-    <h3>16. Borrowing Fee Calculator</h3>
-    <input type="number" id="borrowingDays" placeholder="Borrowing days">
-    <button onclick="calculateBorrowingFee()">Calculate Fee</button>
-    <div id="borrowingResult" class="result"></div>
+                    <div id="arrayResult" class="result"></div>
+                </div>
+            </section>
 
-    <hr>
+            <!-- TASKS 15-19 -->
+            <section id="functions" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASKS 15–19</span>
+                        <h2>Functions & Calculations</h2>
+                        <p>Calculate borrowing fees, prices, fines and return dates.</p>
+                    </div>
+                    <span class="section-icon">ƒx</span>
+                </div>
 
-    <h3>17. Total Price of Three Books</h3>
-    <input type="number" id="price1" placeholder="Book 1 price">
-    <input type="number" id="price2" placeholder="Book 2 price">
-    <input type="number" id="price3" placeholder="Book 3 price">
-    <button onclick="calculateTotalPrice()">Calculate Total</button>
-    <div id="priceResult" class="result"></div>
+                <div class="calculator-grid">
+                    <div class="panel">
+                        <h3>15. Library Fine Calculator</h3>
+                        <label>First Amount (€)</label>
+                        <input type="number" id="fineValue1" placeholder="First amount">
+                        <label>Operation</label>
+                        <select id="fineOperation">
+                            <option value="+">Addition (+)</option>
+                            <option value="-">Subtraction (-)</option>
+                            <option value="*">Multiplication (*)</option>
+                            <option value="/">Division (/)</option>
+                        </select>
+                        <label>Second Amount (€)</label>
+                        <input type="number" id="fineValue2" placeholder="Second amount">
+                        <button onclick="calculateFine()">Calculate Fine</button>
+                        <div id="fineResult" class="result"></div>
+                    </div>
 
-    <hr>
+                    <div class="panel">
+                        <h3>16. Borrowing Fee</h3>
+                        <label>Number of Borrowing Days</label>
+                        <input type="number" id="borrowingDays" placeholder="Enter days">
+                        <button onclick="calculateBorrowingFee()">Calculate Fee</button>
+                        <div id="borrowingResult" class="result"></div>
+                    </div>
 
-    <h3>18. Palindrome Book ID</h3>
-    <input type="text" id="bookID" placeholder="Enter Book ID">
-    <button onclick="checkPalindrome()">Check Palindrome</button>
-    <div id="palindromeResult" class="result"></div>
+                    <div class="panel">
+                        <h3>17. Three Book Prices</h3>
+                        <label>Book 1 Price (€)</label>
+                        <input type="number" id="price1" placeholder="Price 1">
+                        <label>Book 2 Price (€)</label>
+                        <input type="number" id="price2" placeholder="Price 2">
+                        <label>Book 3 Price (€)</label>
+                        <input type="number" id="price3" placeholder="Price 3">
+                        <button onclick="calculateTotalPrice()">Calculate Total</button>
+                        <div id="priceResult" class="result"></div>
+                    </div>
 
-    <hr>
+                    <div class="panel">
+                        <h3>18. Palindrome Book ID</h3>
+                        <label>Enter Book ID</label>
+                        <input type="text" id="bookID" placeholder="e.g. 12321">
+                        <button onclick="checkPalindrome()">Check ID</button>
+                        <div id="palindromeResult" class="result"></div>
+                    </div>
 
-    <h3>19. Days Until Book Return</h3>
-    <input type="date" id="returnDate">
-    <button onclick="calculateRemainingDays()">Calculate Remaining Days</button>
-    <div id="daysResult" class="result"></div>
-</section>
+                    <div class="panel">
+                        <h3>19. Return Date Calculator</h3>
+                        <label>Select Book Return Date</label>
+                        <input type="date" id="returnDate">
+                        <button onclick="calculateRemainingDays()">Calculate Days</button>
+                        <div id="daysResult" class="result"></div>
+                    </div>
+                </div>
+            </section>
 
-<!-- INPUT VALIDATION: TASKS 20-23 -->
-<section id="validation">
-    <h2>4. Input and Validation (Tasks 20–23)</h2>
+            <!-- TASKS 20-23 -->
+            <section id="validation" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASKS 20–23</span>
+                        <h2>Input Validation</h2>
+                        <p>Check and validate information entered by library users.</p>
+                    </div>
+                    <span class="section-icon">✓</span>
+                </div>
 
-    <h3>20. Membership Number (Exactly 8 Digits)</h3>
-    <button onclick="validateMembership()">Enter Membership Number</button>
-    <div id="membershipResult" class="result"></div>
+                <div class="calculator-grid">
+                    <div class="panel">
+                        <h3>20. Membership Number</h3>
+                        <p>Must contain exactly 8 digits.</p>
+                        <button onclick="validateMembership()">Enter Membership Number</button>
+                        <div id="membershipResult" class="result"></div>
+                    </div>
 
-    <hr>
+                    <div class="panel">
+                        <h3>21. Numeric or String Input</h3>
+                        <p>Enter two popup values to identify their types.</p>
+                        <button onclick="compareInputs()">Enter Two Values</button>
+                        <div id="inputResult" class="result"></div>
+                    </div>
 
-    <h3>21. Numeric and String Input</h3>
-    <button onclick="compareInputs()">Enter Two Values</button>
-    <div id="inputResult" class="result"></div>
+                    <div class="panel">
+                        <h3>22. Book Quantity</h3>
+                        <label>Enter Quantity</label>
+                        <input type="number" id="quantity" placeholder="e.g. 5">
+                        <button onclick="validateQuantity()">Validate Quantity</button>
+                        <div id="quantityResult" class="result"></div>
+                    </div>
 
-    <hr>
+                    <div class="panel">
+                        <h3>23. Email Validation</h3>
+                        <label>Enter Email Address</label>
+                        <input type="text" id="emailCheck" placeholder="example@email.com">
+                        <button onclick="validateEmail()">Validate Email</button>
+                        <div id="emailResult" class="result"></div>
+                    </div>
+                </div>
+            </section>
 
-    <h3>22. Validate Book Quantity</h3>
-    <input type="number" id="quantity" placeholder="Enter quantity">
-    <button onclick="validateQuantity()">Validate Quantity</button>
-    <div id="quantityResult" class="result"></div>
+            <!-- TASKS 24-26 -->
+            <section id="members" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASKS 24–26</span>
+                        <h2>Membership Management</h2>
+                        <p>Register library members and manage their information.</p>
+                    </div>
+                    <span class="section-icon">♙</span>
+                </div>
 
-    <hr>
+                <div class="panel">
+                    <h3>New Member Registration</h3>
+                    <form id="memberForm">
+                        <div class="form-grid">
+                            <div>
+                                <label>Member Name</label>
+                                <input type="text" id="memberName" placeholder="Full name" required>
+                            </div>
+                            <div>
+                                <label>Email Address</label>
+                                <input type="email" id="memberEmail" placeholder="Email address" required>
+                            </div>
+                            <div>
+                                <label>Phone Number</label>
+                                <input type="tel" id="memberPhone" placeholder="Phone number" required>
+                            </div>
+                            <div>
+                                <label>Membership Category</label>
+                                <select id="memberCategory" required>
+                                    <option value="">Select Category</option>
+                                    <option>Student</option>
+                                    <option>Teacher</option>
+                                    <option>General</option>
+                                    <option>Premium</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Registration Date</label>
+                                <input type="date" id="registrationDate" required>
+                            </div>
+                        </div>
 
-    <h3>23. Validate Email Address</h3>
-    <input type="text" id="emailCheck" placeholder="Enter email address">
-    <button onclick="validateEmail()">Validate Email</button>
-    <div id="emailResult" class="result"></div>
-</section>
+                        <div class="button-group">
+                            <button type="submit">Register Member</button>
+                            <button type="reset" class="danger-btn">Reset Form & Members</button>
+                        </div>
+                    </form>
+                </div>
 
-<!-- FORMS: TASKS 24-26 -->
-<section id="members">
-    <h2>5. Library Membership Form (Tasks 24–26)</h2>
+                <div class="panel">
+                    <div class="table-heading">
+                        <h3>Registered Members</h3>
+                        <span class="count-label" id="tableMemberCount">0 Members</span>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Category</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody id="memberTable">
+                                <tr>
+                                    <td colspan="6" class="empty-cell">No members registered yet.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
 
-    <form id="memberForm">
-        <label>Member Name:</label>
-        <input type="text" id="memberName" required>
+            <!-- TASKS 27-28 & 30 -->
+            <section id="objects" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASKS 27–28 & 30</span>
+                        <h2>Book Catalogue</h2>
+                        <p>Explore book objects and interact with individual book cards.</p>
+                    </div>
+                    <span class="section-icon">▣</span>
+                </div>
 
-        <label>Email:</label>
-        <input type="email" id="memberEmail" required>
+                <div class="panel">
+                    <div class="table-heading">
+                        <h3>Library Collection</h3>
+                        <button onclick="displayBookObjects()">Load Book Cards</button>
+                    </div>
+                    <p class="helper-text">Select the colour button on any card to change its background.</p>
+                    <div id="bookCards" class="book-grid">
+                        <div class="empty-state">Click "Load Book Cards" to display the collection.</div>
+                    </div>
+                </div>
+            </section>
 
-        <label>Phone:</label>
-        <input type="tel" id="memberPhone" required>
+            <!-- TASK 29 -->
+            <section id="timer" class="content-section">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">TASK 29</span>
+                        <h2>Borrowing Countdown</h2>
+                        <p>Control the borrowing countdown using the timer buttons.</p>
+                    </div>
+                    <span class="section-icon">◷</span>
+                </div>
 
-        <label>Membership Category:</label>
-        <select id="memberCategory" required>
-            <option value="">Select Category</option>
-            <option value="Student">Student</option>
-            <option value="Teacher">Teacher</option>
-            <option value="General">General</option>
-            <option value="Premium">Premium</option>
-        </select>
+                <div class="timer-panel">
+                    <div class="timer-icon">⏳</div>
+                    <span class="eyebrow">LIBRARY BORROWING TIMER</span>
+                    <div id="countdown" class="countdown">01:00</div>
+                    <p id="timerStatus">Ready to start your countdown.</p>
+                    <div class="button-group timer-buttons">
+                        <button onclick="startTimer()">▶ Start</button>
+                        <button class="secondary-btn" onclick="pauseTimer()">Ⅱ Pause</button>
+                        <button class="danger-btn" onclick="resetTimer()">↻ Reset</button>
+                    </div>
+                </div>
+            </section>
 
-        <label>Registration Date:</label>
-        <input type="date" id="registrationDate" required>
+        </main>
 
-        <button type="submit">Register Member</button>
-        <button type="reset" class="resetButton">Reset Form and Members</button>
-    </form>
+        <footer>
+            <strong>LIBRARYHUB</strong>
+            <p>Digital Library Portal | Web Technologies Practical Examination 2026/2027</p>
+            <p>Developed with HTML, CSS and JavaScript</p>
+        </footer>
 
-    <h3>Registered Library Members</h3>
-
-    <div class="table-container">
-        <table>
-            <thead>
-                <tr>
-                    <th>#</th>
-                    <th>Name</th>
-                    <th>Email</th>
-                    <th>Phone</th>
-                    <th>Category</th>
-                    <th>Date</th>
-                </tr>
-            </thead>
-            <tbody id="memberTable"></tbody>
-        </table>
     </div>
-</section>
-
-<!-- OBJECTS: TASKS 27-28 -->
-<section id="objects">
-    <h2>6. Objects and Book Cards (Tasks 27–28)</h2>
-
-    <button onclick="displayBookObjects()">Display Three Book Objects</button>
-
-    <div id="bookCards" class="book-grid"></div>
-</section>
-
-<!-- TIMER: TASK 29 -->
-<section id="timer">
-    <h2>7. Book Borrowing Countdown Timer (Task 29)</h2>
-
-    <div class="timer">
-        <h1 id="countdown">01:00</h1>
-
-        <button onclick="startTimer()">Start</button>
-        <button onclick="pauseTimer()">Pause</button>
-        <button onclick="resetTimer()">Reset</button>
-    </div>
-</section>
-
-</main>
-
-<footer>
-    <p>Digital Library Portal | Practical Examination 2026/2027</p>
-    <p>HTML | CSS | JavaScript</p>
-</footer>
+</div>
 
 <script src="script.js"></script>
-
 </body>
 </html>
