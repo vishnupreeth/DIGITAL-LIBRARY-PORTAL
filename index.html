@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Library Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Digital Library Portal</h1>
+    <p>Manage Books, Members and Borrowing Records</p>
+</header>
+
+<nav>
+    <a href="#strings">String Tasks</a>
+    <a href="#arrays">Array Tasks</a>
+    <a href="#functions">Calculations</a>
+    <a href="#validation">Validation</a>
+    <a href="#members">Members</a>
+    <a href="#objects">Book Objects</a>
+    <a href="#timer">Countdown</a>
+</nav>
+
+<main>
+
+<!-- STRING MANIPULATION: TASKS 1-6 -->
+<section id="strings">
+    <h2>1. String Manipulation (Tasks 1–6)</h2>
+
+    <label>Book Title:</label>
+    <input type="text" id="bookTitle" placeholder="Enter book title">
+
+    <button onclick="reverseTitle()">Reverse Title</button>
+    <button onclick="extractCharacters()">Extract Characters</button>
+    <button onclick="lowercaseTitle()">Convert to Lowercase</button>
+
+    <div id="stringResult" class="result"></div>
+
+    <hr>
+
+    <label>Book Description:</label>
+    <textarea id="bookDescription" placeholder="Enter book description"></textarea>
+
+    <button onclick="findLongestWord()">Find Longest Word</button>
+    <button onclick="countWordsSymbols()">Count Words and Symbols</button>
+
+    <label>Old Author Name:</label>
+    <input type="text" id="oldAuthor" placeholder="Old author name">
+
+    <label>New Author Name:</label>
+    <input type="text" id="newAuthor" placeholder="New author name">
+
+    <button onclick="replaceAuthor()">Replace Author</button>
+
+    <div id="descriptionResult" class="result"></div>
+</section>
+
+<!-- ARRAYS: TASKS 7-14 -->
+<section id="arrays">
+    <h2>2. Arrays and Array Methods (Tasks 7–14)</h2>
+
+    <button onclick="displayBooks()">Display Six Books</button>
+    <button onclick="showFourthBook()">Show Fourth Book</button>
+
+    <label>Add Book Using Popup:</label>
+    <button onclick="addBookPrompt()">Add Book</button>
+
+    <label>Find Book Index:</label>
+    <input type="text" id="searchBook" placeholder="Enter book title">
+    <button onclick="findBookIndex()">Find Index</button>
+
+    <button onclick="uppercaseBooks()">Convert All to Uppercase</button>
+    <button onclick="removeDuplicates()">Remove Duplicates</button>
+
+    <label>Remove Book (position 1–6):</label>
+    <input type="number" id="removePosition" placeholder="Enter position">
+    <button onclick="removeBook()">Remove Using Splice</button>
+
+    <label>Insert New Book:</label>
+    <input type="text" id="insertBook" placeholder="New book title">
+    <input type="number" id="insertPosition" placeholder="Position (1–7)">
+    <button onclick="insertBook()">Insert Using Splice</button>
+
+    <div id="arrayResult" class="result"></div>
+</section>
+
+<!-- FUNCTIONS: TASKS 15-19 -->
+<section id="functions">
+    <h2>3. Functions and Calculations (Tasks 15–19)</h2>
+
+    <h3>15. Library Fine Calculator</h3>
+    <input type="number" id="fineValue1" placeholder="First amount">
+    <select id="fineOperation">
+        <option value="+">Addition (+)</option>
+        <option value="-">Subtraction (-)</option>
+        <option value="*">Multiplication (*)</option>
+        <option value="/">Division (/)</option>
+    </select>
+    <input type="number" id="fineValue2" placeholder="Second amount">
+    <button onclick="calculateFine()">Calculate</button>
+    <div id="fineResult" class="result"></div>
+
+    <hr>
+
+    <h3>16. Borrowing Fee Calculator</h3>
+    <input type="number" id="borrowingDays" placeholder="Borrowing days">
+    <button onclick="calculateBorrowingFee()">Calculate Fee</button>
+    <div id="borrowingResult" class="result"></div>
+
+    <hr>
+
+    <h3>17. Total Price of Three Books</h3>
+    <input type="number" id="price1" placeholder="Book 1 price">
+    <input type="number" id="price2" placeholder="Book 2 price">
+    <input type="number" id="price3" placeholder="Book 3 price">
+    <button onclick="calculateTotalPrice()">Calculate Total</button>
+    <div id="priceResult" class="result"></div>
+
+    <hr>
+
+    <h3>18. Palindrome Book ID</h3>
+    <input type="text" id="bookID" placeholder="Enter Book ID">
+    <button onclick="checkPalindrome()">Check Palindrome</button>
+    <div id="palindromeResult" class="result"></div>
+
+    <hr>
+
+    <h3>19. Days Until Book Return</h3>
+    <input type="date" id="returnDate">
+    <button onclick="calculateRemainingDays()">Calculate Remaining Days</button>
+    <div id="daysResult" class="result"></div>
+</section>
+
+<!-- INPUT VALIDATION: TASKS 20-23 -->
+<section id="validation">
+    <h2>4. Input and Validation (Tasks 20–23)</h2>
+
+    <h3>20. Membership Number (Exactly 8 Digits)</h3>
+    <button onclick="validateMembership()">Enter Membership Number</button>
+    <div id="membershipResult" class="result"></div>
+
+    <hr>
+
+    <h3>21. Numeric and String Input</h3>
+    <button onclick="compareInputs()">Enter Two Values</button>
+    <div id="inputResult" class="result"></div>
+
+    <hr>
+
+    <h3>22. Validate Book Quantity</h3>
+    <input type="number" id="quantity" placeholder="Enter quantity">
+    <button onclick="validateQuantity()">Validate Quantity</button>
+    <div id="quantityResult" class="result"></div>
+
+    <hr>
+
+    <h3>23. Validate Email Address</h3>
+    <input type="text" id="emailCheck" placeholder="Enter email address">
+    <button onclick="validateEmail()">Validate Email</button>
+    <div id="emailResult" class="result"></div>
+</section>
+
+<!-- FORMS: TASKS 24-26 -->
+<section id="members">
+    <h2>5. Library Membership Form (Tasks 24–26)</h2>
+
+    <form id="memberForm">
+        <label>Member Name:</label>
+        <input type="text" id="memberName" required>
+
+        <label>Email:</label>
+        <input type="email" id="memberEmail" required>
+
+        <label>Phone:</label>
+        <input type="tel" id="memberPhone" required>
+
+        <label>Membership Category:</label>
+        <select id="memberCategory" required>
+            <option value="">Select Category</option>
+            <option value="Student">Student</option>
+            <option value="Teacher">Teacher</option>
+            <option value="General">General</option>
+            <option value="Premium">Premium</option>
+        </select>
+
+        <label>Registration Date:</label>
+        <input type="date" id="registrationDate" required>
+
+        <button type="submit">Register Member</button>
+        <button type="reset" class="resetButton">Reset Form and Members</button>
+    </form>
+
+    <h3>Registered Library Members</h3>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                </tr>
+            </thead>
+            <tbody id="memberTable"></tbody>
+        </table>
+    </div>
+</section>
+
+<!-- OBJECTS: TASKS 27-28 -->
+<section id="objects">
+    <h2>6. Objects and Book Cards (Tasks 27–28)</h2>
+
+    <button onclick="displayBookObjects()">Display Three Book Objects</button>
+
+    <div id="bookCards" class="book-grid"></div>
+</section>
+
+<!-- TIMER: TASK 29 -->
+<section id="timer">
+    <h2>7. Book Borrowing Countdown Timer (Task 29)</h2>
+
+    <div class="timer">
+        <h1 id="countdown">01:00</h1>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Digital Library Portal | Practical Examination 2026/2027</p>
+    <p>HTML | CSS | JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
